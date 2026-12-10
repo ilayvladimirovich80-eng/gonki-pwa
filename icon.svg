@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" rx="90" fill="#101a2b"/>
+  <path d="M70 340 L150 150 L362 150 L442 340 Z" fill="#303c4d"/>
+  <path d="M256 170 V320" stroke="white" stroke-width="20" stroke-dasharray="35 25"/>
+  <path d="M160 300 L190 220 L322 220 L352 300 Z" fill="#ff4d4f"/>
+  <rect x="115" y="280" width="45" height="90" rx="12" fill="#080b10"/>
+  <rect x="352" y="280" width="45" height="90" rx="12" fill="#080b10"/>
+  <text x="256" y="430" text-anchor="middle" font-size="55" font-weight="bold" fill="#ffd400">√ŒÕ »</text>
+</svg>
